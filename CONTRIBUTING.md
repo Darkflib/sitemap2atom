@@ -35,9 +35,8 @@ it can run in CI:
 
 ```bash
 uv run pytest                 # run the tests
-uv run flake8 src tests       # lint
-uv run black --check src tests
-uv run isort --check src tests
+uv run ruff check src tests   # lint (incl. import sorting)
+uv run ruff format --check src tests
 uv run mypy src               # type-check
 ```
 

@@ -120,9 +120,7 @@ def test_enrich_url_list_to_atom_empty_feed_is_valid():
     assert feed.find("id").text.startswith("urn:uuid:")
     assert feed.find("updated") is not None
 
-    self_links = [
-        link for link in feed.findall("link") if link.get("rel") == "self"
-    ]
+    self_links = [link for link in feed.findall("link") if link.get("rel") == "self"]
     assert len(self_links) == 1
     # No URLs were supplied, so there should be no entries.
     assert feed.findall("entry") == []

@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Development tooling: replace black, isort and flake8 with ruff
+  (`ruff format` and `ruff check`). Removes the vulnerable black dependency
+  (GHSA-cg8m-r9f2-5wm2) instead of bumping it.
+
 ## [0.1.1] - 2026-06-09
 
 ### Fixed

@@ -47,9 +47,7 @@ packages = ["src/sitemap2atom"]
 dev = [
     "mypy>=1.16.0",
     "pytest>=6.2.4",
-    "black>=21.7b0",
-    "isort>=5.9.3",
-    "flake8>=3.9.2",
+    "ruff>=0.14.0",
     "pre-commit>=2.13.0",
     "coverage>=5.5",
     "types-requests>=2.25.1",
@@ -60,3 +58,11 @@ dev = [
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
+[tool.ruff.lint]
+# E/W: pycodestyle, F: pyflakes (as flake8), I: isort
+select = ["E", "W", "F", "I"]

@@ -79,7 +79,7 @@ def parse_metadata(html, url):
         if not prop or not content:
             continue
         if prop.startswith("og:"):
-            prop = prop[len("og:"):]
+            prop = prop[len("og:") :]
         metadata["opengraph"][prop] = content
 
     # Extract Twitter metadata
